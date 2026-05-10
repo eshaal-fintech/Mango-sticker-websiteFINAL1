@@ -1,0 +1,285 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Ripeness Sticker System</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #e9e9e9;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* ================= HEADER ================= */
+
+        .header {
+            margin-bottom: 60px;
+        }
+
+        .logo-title {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .circle-logo {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: conic-gradient( #1b5e20 0deg 60deg, #7cb342 60deg 120deg, #9e9d24 120deg 180deg, #fbc02d 180deg 240deg, #fb8c00 240deg 300deg, #6d4c41 300deg 360deg );
+            border: 4px solid white;
+        }
+
+        h1 {
+            color: #003b13;
+            font-size: 58px;
+            font-weight: 900;
+            line-height: 1.1;
+        }
+
+        .tagline {
+            margin-top: 25px;
+            font-size: 28px;
+            font-style: italic;
+            font-weight: bold;
+            color: #0a3d18;
+        }
+
+        /* ================= GRID ================= */
+
+        .grid {
+            max-width: 900px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .fruit-card {
+            background: #003b13;
+            border-radius: 18px;
+            padding: 35px 20px;
+            min-height: 220px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+            .fruit-card:hover {
+                transform: translateY(-6px);
+            }
+
+            .fruit-card h2 {
+                color: white;
+                font-size: 42px;
+                margin-bottom: 12px;
+            }
+
+            .fruit-card p {
+                color: #ddd;
+                margin-bottom: 22px;
+                font-size: 18px;
+            }
+
+        .fruit-btn {
+            background: #1faa59;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+            .fruit-btn:hover {
+                background: #15803d;
+            }
+
+        /* ================= FRUIT LOGOS ================= */
+
+        .fruit-logo {
+            position: absolute;
+            font-size: 58px;
+        }
+
+        .left {
+            left: -12px;
+            bottom: -12px;
+        }
+
+        .right {
+            right: -12px;
+            bottom: -12px;
+        }
+
+        /* ================= MEDIA QUERIES ================= */
+
+        /* Tablet */
+
+        @media(max-width:900px) {
+
+            h1 {
+                font-size: 46px;
+            }
+
+            .tagline {
+                font-size: 22px;
+            }
+
+            .fruit-card h2 {
+                font-size: 34px;
+            }
+        }
+
+        /* Mobile */
+
+        @media(max-width:600px) {
+
+            body {
+                padding: 25px 15px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            .tagline {
+                font-size: 18px;
+            }
+
+            .fruit-card {
+                min-height: 200px;
+            }
+
+                .fruit-card h2 {
+                    font-size: 30px;
+                }
+
+            .fruit-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <div class="header">
+
+        <div class="logo-title">
+
+            <div class="circle-logo"></div>
+
+            <h1>
+                SMART RIPENESS <br>
+                STICKER SYSTEM
+            </h1>
+
+        </div>
+
+        <div class="tagline">
+            “COLORING FRESHNESS WITH SCIENCE.”
+        </div>
+
+    </div>
+
+    <!-- ================= BUTTONS ================= -->
+
+    <div class="grid">
+
+        <!-- MANGO -->
+        <div class="fruit-card">
+
+            <div class="fruit-logo left">🥭</div>
+
+            <h2>MANGO</h2>
+
+            <p>Click below for more</p>
+            <button class="fruit-btn"
+                    onclick="window.open('mangoo2.html','_blank')">
+
+                OPEN
+
+            </button>
+
+        </div>
+
+        <!-- AVOCADO -->
+        <div class="fruit-card">
+
+            <div class="fruit-logo right">🥑</div>
+
+            <h2>AVOCADO</h2>
+
+            <p>Not Available</p>
+
+            <button class="fruit-btn">
+
+                OPEN
+
+            </button>
+
+        </div>
+
+        <!-- BANANA -->
+        <div class="fruit-card">
+
+            <div class="fruit-logo left">🍌</div>
+
+            <h2>BANANA</h2>
+
+            <p>Not Available</p>
+
+            <button class="fruit-btn">  
+                OPEN
+
+            </button>
+
+        </div>
+
+        <!-- PAPAYA -->
+        <div class="fruit-card">
+
+            <div class="fruit-logo right">🍈</div>
+
+            <h2>PAPAYA</h2>
+
+            <p>Not Available</p>
+
+            <button class="fruit-btn">
+                
+                OPEN
+
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
